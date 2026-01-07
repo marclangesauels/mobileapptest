@@ -2,4 +2,4 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', App\Livewire\LandingPage::class);
+Route::get('/', App\Livewire\LandingPage::class)->name('home');
